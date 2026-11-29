@@ -1,22 +1,5 @@
 Package: litesloth-apps
 Architecture: all
-Version: 1.34
-Priority: optional
-Section: web
-Maintainer: LiteSloth <hello@litesloth.com>
-Depends: litesloth-webapp
-Filename: pool/litesloth-apps_1.34_all.deb
-Size: 1352
-MD5sum: bad3192361b62e6b1e2cc63c71231c70
-SHA1: e27980b84b8ba32fca9848d2d27572b87a57e7a7
-SHA256: fa99726a1b2cb2665a9bfe9435bc645e267e84126ea3488135523ef80025e465
-SHA512: b43c9e957dcc389cc8e0213c336f2b6cac06a3e7259184f9f67e479d317987de690f7a39c79a7787702c32558625b476ed1a77e4dbfc8a4c04bad6782e968ede
-Description: PureVibes app and PureSearch settings for LiteSloth OS
- A PureVibes (purevibes.me) app in its own window, and Firefox settings
- that use PureSearch (puresearch.io) as the home page and search.
-
-Package: litesloth-apps
-Architecture: all
 Version: 1.35
 Priority: optional
 Section: web
@@ -49,21 +32,59 @@ Description: PureVibes app and PureSearch settings for LiteSloth OS
  A PureVibes (purevibes.me) app in its own window, and Firefox settings
  that use PureSearch (puresearch.io) as the home page and search.
 
-Package: litesloth-desktop
+Package: litesloth-apps
 Architecture: all
-Version: 1.34
+Version: 1.37
 Priority: optional
-Section: metapackages
+Section: web
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: litesloth-apps, litesloth-scrawl, litesloth-screensaver, litesloth-undo, litesloth-updates, litesloth-wallpapers, litesloth-webapp, pure-calendar, xgate, space
-Filename: pool/litesloth-desktop_1.34_all.deb
-Size: 820
-MD5sum: 6b339d9a263734d0f2ed7c2f80f9723a
-SHA1: ac65dbc6f7ac535343719336cd153da14ec17b35
-SHA256: 056d1ec51f08666d382d11538e8e5471fda32f74b6d48d296ea0c29f332eef46
-SHA512: c7c9731e336ed3555199e203d900d7bd798cb711ca1f3b463eb75332698cd0f4e24301c52b0d901fdbd8643dfa8a6eb4a5c3ca899f0f3f2cf29b8c58d1c2c85e
-Description: Everything LiteSloth OS comes with
- Needs every LiteSloth app, so new ones arrive with the normal updates.
+Depends: litesloth-webapp
+Filename: pool/litesloth-apps_1.37_all.deb
+Size: 1356
+MD5sum: 2dde88429caa9a98a37f62c9e1a3c2d9
+SHA1: c478b181f3dbf639d3534d122c0bbd98ac24d3c0
+SHA256: 140c3116ec95c1c9ecece9f2cbdaedb63573c4567f0aaef1df6f688e897b73fc
+SHA512: 1eff45b0eba2771a9593a4f0716483484201bb4a201d1e476e7d3c6e37d78631df63caa24808e56299cac98a69ea72cc60219801dd84e78d5947ac7a26744c1f
+Description: PureVibes app and PureSearch settings for LiteSloth OS
+ A PureVibes (purevibes.me) app in its own window, and Firefox settings
+ that use PureSearch (puresearch.io) as the home page and search.
+
+Package: litesloth-branding
+Architecture: all
+Version: 1.37
+Priority: optional
+Section: x11
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: python3, python3-pil, fonts-dejavu-core
+Filename: pool/litesloth-branding_1.37_all.deb
+Size: 202984
+MD5sum: 16b4b067213aabbe6bd4b107e85253d3
+SHA1: a91944f36868f13b2635a36bfb899fd57e4bb9d1
+SHA256: b67d2b408aaf5a55def31bba3c7df1ee029b29298816b3fd367c6a941d615a7d
+SHA512: e44cc11c1cbdc8cf206cd574c58d6908a90706de1a8bd0352290e7cc27f88bd4bb7dceba10ff9834808084afae363dd15876ba464bdfe320d37e77d3ff093c56
+Description: LiteSloth OS name, logo, look and sign-in screen
+ Puts the LiteSloth OS name and logo everywhere Kubuntu's used to show, sets
+ the dark LiteSloth look, the lock screen and the sign-in screen, and pins the
+ LiteSloth Family to the taskbar. It puts them back by itself whenever an
+ Ubuntu update brings a Kubuntu name or picture back.
+
+Package: litesloth-cosmic
+Architecture: all
+Version: 1.37
+Priority: optional
+Section: x11
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: apt (>= 2.4), systemd
+Filename: pool/litesloth-cosmic_1.37_all.deb
+Size: 4620
+MD5sum: 9193b08d95be4df4424abbae83071153
+SHA1: 08f9aa9712ea71fd92c57afe4371526f05445d80
+SHA256: 15465acc3936b6140eb2d12647d9df13319205e6e4d496ac36e951d7fcb98186
+SHA512: 18ff1f57a256e10b9fe886b8596cd6a2c250b43fa60ecacc07688654e7c8e92086e3fd92d9f9926b6dcde9d8be7d3dc32c53554d45c42e502329879b0bac9765
+Description: COSMIC desktop for LiteSloth OS
+ Adds System76's COSMIC desktop source (only COSMIC's own packages come from
+ it) and installs COSMIC in the background right after, so it can be picked
+ on the sign-in screen next to Plasma. The keyring comes with this package.
 
 Package: litesloth-desktop
 Architecture: all
@@ -97,22 +118,21 @@ SHA512: 3a492e3b2b86d0934b84cb8e7b06ebcaceff863fa8508c4126c9ad45dcd0939d838b470a
 Description: Everything LiteSloth OS comes with
  Needs every LiteSloth app, so new ones arrive with the normal updates.
 
-Package: litesloth-scrawl
-Architecture: amd64
-Version: 1.34
+Package: litesloth-desktop
+Architecture: all
+Version: 1.37
 Priority: optional
-Section: devel
+Section: metapackages
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: golang-go (>= 2:1.22~) | golang-1.22-go
-Filename: pool/litesloth-scrawl_1.34_amd64.deb
-Size: 2710528
-MD5sum: 7ec2f29801704d1745b77d5c7e4c4daf
-SHA1: c73c61e5152e80862e5bd4ead2f3030472de3ae1
-SHA256: b3f18b37a2f5e3e181d7ba874bb3b4641d3da7189b7b7a1150709cb96fa98ed2
-SHA512: 6783d39d3fbf7a22848c100c3fd05f415d47f244242c00d2b3818790f1f637fb747c5be34b07f069585a43318c3f52d3583414e1913dc9411d93a7616dccbd37
-Description: LiteSloth Scrawl programming language
- Write programs in plain words; scrawl run, scrawl test and scrawl build
- turn them into fast Go programs. Type "scrawl" in a terminal to start.
+Depends: litesloth-apps, litesloth-branding, litesloth-cosmic, litesloth-scrawl, litesloth-screensaver, litesloth-undo, litesloth-updates, litesloth-wallpapers, litesloth-webapp, pure-calendar, pure-player, xgate, space
+Filename: pool/litesloth-desktop_1.37_all.deb
+Size: 840
+MD5sum: b8760d989d39adb5c039d3ac7725a902
+SHA1: 01dc1531db0678e9b6e42deb8b4f806c97677538
+SHA256: 63ace8212d441f08cbcb28da5a901eef51b3118e8d1474cd992ed51bcee93596
+SHA512: 2b5084164236bac11deff29b828709d0ad4ca73feb4e429137602b495056723511cbab719445c5ba31470b0dc12af11e9fe696621e2bd5a55e642d5ab4518d68
+Description: Everything LiteSloth OS comes with
+ Needs every LiteSloth app, so new ones arrive with the normal updates.
 
 Package: litesloth-scrawl
 Architecture: amd64
@@ -148,23 +168,22 @@ Description: LiteSloth Scrawl programming language
  Write programs in plain words; scrawl run, scrawl test and scrawl build
  turn them into fast Go programs. Type "scrawl" in a terminal to start.
 
-Package: litesloth-screensaver
-Architecture: all
-Version: 1.34
+Package: litesloth-scrawl
+Architecture: amd64
+Version: 1.37
 Priority: optional
-Section: x11
+Section: devel
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, kdialog, xprintidle, swayidle, libglib2.0-bin, xdg-user-dirs
-Filename: pool/litesloth-screensaver_1.34_all.deb
-Size: 103348
-MD5sum: ddd68647b4be8abc2e41b62f12753fb1
-SHA1: f34f20bf062d20be0ede4c29906550b90f673fdc
-SHA256: 90a5c84257f5b0662bca6601fdf4c7ac3c08bf196f5edd578bc8d5ed6e1466b1
-SHA512: e67d8fb010936c97481e43c4f836e419b843e7e879322e14658fc5d12efea551307a8d1b9c63c3061eb4943b99a8d5e9f2cd4bc78a53db56a096b99f401cbd16
-Description: LiteSloth Screen Saver
- Charlie scenes (Charlie's pictures, slowly moving, with fireflies, sparks,
- sunlight, city lights or stars), the Sloth Clock, or a slideshow of your
- photos, shown after a few minutes without use.
+Depends: golang-go (>= 2:1.22~) | golang-1.22-go
+Filename: pool/litesloth-scrawl_1.37_amd64.deb
+Size: 2716456
+MD5sum: a58a077eea2a0f3c5c1df7fdab76380f
+SHA1: 10fe356013a866cb4d1988d6856b72653ba297a9
+SHA256: 57269cf4f0e14dd3bfdb0a83ded94ab93f3af486c68e4fc886df711bc2d2f9ee
+SHA512: b9954091ac5f48863ec07a489858f18113a4008967a85ab994377a43baad2a1cf5f24a330d846d06fa3d134dc66fcdf0afc87b4c409f0ec8c70e05c856b7d63a
+Description: LiteSloth Scrawl programming language
+ Write programs in plain words; scrawl run, scrawl test and scrawl build
+ turn them into fast Go programs. Type "scrawl" in a terminal to start.
 
 Package: litesloth-screensaver
 Architecture: all
@@ -202,24 +221,23 @@ Description: LiteSloth Screen Saver
  sunlight, city lights or stars), the Sloth Clock, or a slideshow of your
  photos, shown after a few minutes without use.
 
-Package: litesloth-undo
+Package: litesloth-screensaver
 Architecture: all
-Version: 1.34
+Version: 1.37
 Priority: optional
-Section: admin
+Section: x11
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: timeshift, rsync, python3, util-linux, kdialog, pkexec | policykit-1, libnotify-bin
-Filename: pool/litesloth-undo_1.34_all.deb
-Size: 8144
-MD5sum: 4ffa784a9d16f613c671a86faa771e38
-SHA1: 062d2e9d5939bc915f6b6b7a9af3aaf4ff81822e
-SHA256: 1dd6f62956017cd9ff3c08443dfdca89dfd4cff5cb1dada3bff3a8c03e5de27a
-SHA512: 678239e66a047bd02a48aefe441a038f5ad16c786893ab4879ff460f8ca0e6ca2e4cdb9aa729d9d14014b98403458cf9e97d40e7977598c5c5ed87cc192562bd
-Description: Undo a bad update on LiteSloth OS
- Makes a restore point (a Timeshift snapshot of the system, not your files)
- before every update and keeps the newest three. If an update causes
- trouble, open "Undo Last Update", or pick "LiteSloth OS: undo the last
- update" in the start-up menu when the computer won't start properly.
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, kdialog, xprintidle, swayidle, libglib2.0-bin, xdg-user-dirs
+Filename: pool/litesloth-screensaver_1.37_all.deb
+Size: 103336
+MD5sum: 43ef9991b1e23634586bf8c8c153415d
+SHA1: 31c96a7dbf9c94ae8feb077985132ee97a62c75c
+SHA256: deb987cd1fd420c1e11cef8c97d92551734b0c9446c606e70815bc801476213d
+SHA512: 066f56d0cc4e0fe98d8d9d0abc4be121208d59848e15fb8238fe28d614b96c55493387ba02206d301c6acb81108a75360165446259ad35b13c9a8a2f577f09c1
+Description: LiteSloth Screen Saver
+ Charlie scenes (Charlie's pictures, slowly moving, with fireflies, sparks,
+ sunlight, city lights or stars), the Sloth Clock, or a slideshow of your
+ photos, shown after a few minutes without use.
 
 Package: litesloth-undo
 Architecture: all
@@ -259,22 +277,24 @@ Description: Undo a bad update on LiteSloth OS
  trouble, open "Undo Last Update", or pick "LiteSloth OS: undo the last
  update" in the start-up menu when the computer won't start properly.
 
-Package: litesloth-updates
+Package: litesloth-undo
 Architecture: all
-Version: 1.34
-Priority: important
+Version: 1.37
+Priority: optional
 Section: admin
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: apt (>= 2.4), unattended-upgrades, systemd
-Filename: pool/litesloth-updates_1.34_all.deb
-Size: 2712
-MD5sum: 98d2d9a56a0ca291bc68441e3703685e
-SHA1: 68a928c13e1abc9cf59df68e1c69144bcf86a9ce
-SHA256: 45b8973186098b47eb1e8777b12da55a1fcf3315be4f2798315b01ccea3aa554
-SHA512: 886d50f7cacb92e4f08127ccc10c4038942ce61d620f6f97e5d8d7c48ac621375cd76c6472c509f2ebad16a0a88c7ed540f8441cecb7dc116d466a3bf42fdc86
-Description: LiteSloth update channel
- Adds the signed LiteSloth update channel, so new versions of the
- LiteSloth Family arrive with the normal updates and install themselves.
+Depends: timeshift, rsync, python3, util-linux, kdialog, pkexec | policykit-1, libnotify-bin
+Filename: pool/litesloth-undo_1.37_all.deb
+Size: 8136
+MD5sum: fd3a67c80fe45f304439b0ee4afffe72
+SHA1: 4a1d031ec6af87fb019b2e28e79669064396a47a
+SHA256: a480b6dc428ae53a07fb7f3a7cdf51beeb8b7ca6feadf5f38c61f7177a39b21f
+SHA512: 90faa86e35de0f74d49166355b520a44c13979a7314af8f1ec72ffb24769cd2059167db2b000762f55600cd9a6b92e05b59a9b0e9eb40c80aa489dcf7498efd0
+Description: Undo a bad update on LiteSloth OS
+ Makes a restore point (a Timeshift snapshot of the system, not your files)
+ before every update and keeps the newest three. If an update causes
+ trouble, open "Undo Last Update", or pick "LiteSloth OS: undo the last
+ update" in the start-up menu when the computer won't start properly.
 
 Package: litesloth-updates
 Architecture: all
@@ -310,21 +330,22 @@ Description: LiteSloth update channel
  Adds the signed LiteSloth update channel, so new versions of the
  LiteSloth Family arrive with the normal updates and install themselves.
 
-Package: litesloth-wallpapers
+Package: litesloth-updates
 Architecture: all
-Version: 1.34
-Priority: optional
-Section: x11
+Version: 1.37
+Priority: important
+Section: admin
 Maintainer: LiteSloth <hello@litesloth.com>
-Filename: pool/litesloth-wallpapers_1.34_all.deb
-Size: 6247652
-MD5sum: 598f9864f33a5717972313384808afdf
-SHA1: d290c9e0c4fd31d6b25b7c0f55fade0771f08515
-SHA256: c01644db21e12215c0bbec66e80b9f4ea351efe515e6b1b9d8e83f97ee8fa966
-SHA512: 8a06bf098e2cf3fc905d970c6fcb180b5a86dd047c25d8dd4ec8c2dec62dc798f8ab19a723be70057fa5efce714d83ee53f03149ebca228b305176af80173763
-Description: LiteSloth wallpapers
- Charlie's badge in deep space (the LiteSloth OS default) and Charlie in
- the City, Climbing, Building and in the Field.
+Depends: apt (>= 2.4), unattended-upgrades, systemd
+Filename: pool/litesloth-updates_1.37_all.deb
+Size: 2716
+MD5sum: 19a973f8c5581dd17a9b567cc1f9047d
+SHA1: 32a1bcb1b2043a2894ae19111687f61fe6d52e44
+SHA256: f70c496caf2432c61ed01a0c7ff3d4628908ecc3b5150f4af11ba72b3b8a1c4a
+SHA512: fbb977cc6b379daf3bf80f8d7bcb23d35a26a0f032c0bc65c327f110f42fe76bb4c97366e4aae3f83db59d897614cb17433298d5428d0e273c13ade729dfa1fe
+Description: LiteSloth update channel
+ Adds the signed LiteSloth update channel, so new versions of the
+ LiteSloth Family arrive with the normal updates and install themselves.
 
 Package: litesloth-wallpapers
 Architecture: all
@@ -358,22 +379,21 @@ Description: LiteSloth wallpapers
  Charlie's badge in deep space (the LiteSloth OS default) and Charlie in
  the City, Climbing, Building and in the Field.
 
-Package: litesloth-webapp
+Package: litesloth-wallpapers
 Architecture: all
-Version: 1.34
+Version: 1.37
 Priority: optional
-Section: web
+Section: x11
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, libnotify-bin, xdg-utils
-Filename: pool/litesloth-webapp_1.34_all.deb
-Size: 3452
-MD5sum: 3e71fbfbead73b2981b960c09008f463
-SHA1: 988d0aefee5cdf2cbc783a81d377b227c11b3365
-SHA256: 5306784b34f4f30f9da4cfc2fad0a87c0fdc20f36c34c7df51cca3acc3b344ef
-SHA512: b4c1bb6e11dc241f10d6509e60de8e1a72f24f0be31b2057e7c5dd92cc8cc6cb693f5da6e09c4456217452ead0e1341d059a68feb1d876e7f134ef768c6b3bcb
-Description: LiteSloth web app windows
- Opens a website or a local LiteSloth app in its own window with its own
- taskbar icon. Used by PureSearch, PureVibes and Pure Calendar.
+Filename: pool/litesloth-wallpapers_1.37_all.deb
+Size: 6247688
+MD5sum: b5a2270f058d3960b09daf944869d7dc
+SHA1: 8e706cf8ea1b3c164a9c8de11603af046d94f7c5
+SHA256: cb41d96bb6510a68def682325a92acce81fe039670b71cec33bc8956c8700f3a
+SHA512: 77082bb2f9159bc89acea2e2c62490fc2ae023fcdb6ad3516b5a1a8382331f5c1376b1bc35e6c19626a8b6090d5e6475fa55af37a01f5ce61ca4484be3546137
+Description: LiteSloth wallpapers
+ Charlie's badge in deep space (the LiteSloth OS default) and Charlie in
+ the City, Climbing, Building and in the Field.
 
 Package: litesloth-webapp
 Architecture: all
@@ -409,22 +429,22 @@ Description: LiteSloth web app windows
  Opens a website or a local LiteSloth app in its own window with its own
  taskbar icon. Used by PureSearch, PureVibes and Pure Calendar.
 
-Package: litesloth-welcome
+Package: litesloth-webapp
 Architecture: all
-Version: 1.34
+Version: 1.37
 Priority: optional
-Section: admin
+Section: web
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: python3, python3-gi, gir1.2-gtk-3.0
-Filename: pool/litesloth-welcome_1.34_all.deb
-Size: 3040
-MD5sum: 3ee696ea2379a04aab4cf7d885855934
-SHA1: 36c6303356b6c7a2af4b77bbc2e53e16fa45511e
-SHA256: f3c9aa7e57213f6ac20f6fc9a2db3962fd56f3bede341e2b49133c0e9efa56f8
-SHA512: af5e4e35805138e224ba62aab957b6adb216e4ca4c6cb528414ebe73937a741cfc569fd4c47f5b0d7521ba8dcd3b000369241fbd6e79e612f57df3665fd45666
-Description: LiteSloth OS welcome window for the live USB
- The "Try LiteSloth OS / Install LiteSloth OS" window shown when the
- computer starts from a LiteSloth OS USB stick.
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, libnotify-bin, xdg-utils
+Filename: pool/litesloth-webapp_1.37_all.deb
+Size: 3452
+MD5sum: e185ff8cadf3432fc664fc9a1d08c3b4
+SHA1: 298be44c81bb4be107d6c154a58ff573ee2eff36
+SHA256: 3957c0f8f093a20511fdb9049356c89560457a8cf5763d84acf8632fb7448394
+SHA512: fc4bc468d8fe37f936c447fabdfce4d8c6851599ebcfe7e74528240959d9b7dbc27eaf20a141466b0233a0dfc34d939dd5d5e1c02cd3efadb5ef89484535ebae
+Description: LiteSloth web app windows
+ Opens a website or a local LiteSloth app in its own window with its own
+ taskbar icon. Used by PureSearch, PureVibes and Pure Calendar.
 
 Package: litesloth-welcome
 Architecture: all
@@ -460,22 +480,22 @@ Description: LiteSloth OS welcome window for the live USB
  The "Try LiteSloth OS / Install LiteSloth OS" window shown when the
  computer starts from a LiteSloth OS USB stick.
 
-Package: pure-calendar
-Architecture: amd64
-Version: 1.34
+Package: litesloth-welcome
+Architecture: all
+Version: 1.37
 Priority: optional
-Section: misc
+Section: admin
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: litesloth-webapp, python3, libnotify-bin, kdialog, procps
-Filename: pool/pure-calendar_1.34_amd64.deb
-Size: 3957488
-MD5sum: e8e8b021cc75f17b8a205289dda56fa1
-SHA1: 65da24687f32d83f61837eb06c651744e2407f53
-SHA256: e773256474907b887b89a05618fbf5b97f814546815ddfa428d0bf862189c834
-SHA512: 1e104e05b2c31280badf62ed093f4f0edba97801662df69aff9f91eff862cfa7828f2e2706d2c974c02e5cb713d0ee01b696f113e2c08f919e3c65c7de61c82d
-Description: Pure Calendar, the LiteSloth OS calendar
- Months, weeks and days, repeating events, notes and reminders, and import
- from Google Calendar (.ics). Written in LiteSloth Scrawl.
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Filename: pool/litesloth-welcome_1.37_all.deb
+Size: 3036
+MD5sum: 5c2077d16045057737d4b3ddbccfd93a
+SHA1: d6050a6d4ca2710ced0d2de3800586ab79b9075e
+SHA256: 836e63743722356e488e97c247b05282b069e0e8a56591b864e2e9cb5e7810a9
+SHA512: feef520c5862b93820ecccb478f0a41393e4f41e671abf84c80977a25b673d1ed8a6b0bbdd20df96550f2052129e3ab32ff8acc81d973883b59f60262ea6ba5e
+Description: LiteSloth OS welcome window for the live USB
+ The "Try LiteSloth OS / Install LiteSloth OS" window shown when the
+ computer starts from a LiteSloth OS USB stick.
 
 Package: pure-calendar
 Architecture: amd64
@@ -511,6 +531,23 @@ Description: Pure Calendar, the LiteSloth OS calendar
  Months, weeks and days, repeating events, notes and reminders, and import
  from Google Calendar (.ics). Written in LiteSloth Scrawl.
 
+Package: pure-calendar
+Architecture: amd64
+Version: 1.37
+Priority: optional
+Section: misc
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: litesloth-webapp, python3, libnotify-bin, kdialog, procps
+Filename: pool/pure-calendar_1.37_amd64.deb
+Size: 3958536
+MD5sum: 8a6a445c0db41cd0b2bcae805e8f538b
+SHA1: ffbcdf6935715fb264ce425a0cb01dabba7a63ff
+SHA256: 7588d1c81fb83923cedaece8fe00fc64018d1f75970988ede53dc6fbb5fef5bc
+SHA512: 0383e7962c68b51bd728563b236cb9c6856bbb25629eb3b1628c98a4dd559592e87ce97a39ea519a11e8796d9bbda974da0e0029b8d708cb69351140928a2956
+Description: Pure Calendar, the LiteSloth OS calendar
+ Months, weeks and days, repeating events, notes and reminders, and import
+ from Google Calendar (.ics). Written in LiteSloth Scrawl.
+
 Package: pure-player
 Architecture: amd64
 Version: 1.36
@@ -524,6 +561,24 @@ MD5sum: aea09030accfa6988d635ca92f43bcc9
 SHA1: 4545b503c22e206c6836c38a78e0758a2644862d
 SHA256: a694b9c42864bcc2596d0e795f997d71b1246c2981c15844abda723e2fdb0b60
 SHA512: 356c0078a5b740ef96e36e5d64606bcd9a50bf2b3a307830ee5e956caac62f36d3794a05eb1ea37b20df30daba993c7fbfd780f5e97dc1b4220f7c44f355037a
+Description: Pure Player, the LiteSloth OS media player
+ Plays audio CDs, DVDs, and the music and videos in your folders, and opens
+ by itself when you put in a disc. Written in LiteSloth Scrawl; mpv does the
+ playing underneath.
+
+Package: pure-player
+Architecture: amd64
+Version: 1.37
+Priority: optional
+Section: video
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: litesloth-webapp, mpv, libdvdnav4, eject, udev
+Filename: pool/pure-player_1.37_amd64.deb
+Size: 2521932
+MD5sum: 5cea9899fed3d0e0fd62e91cdea5448e
+SHA1: d492e4cc08d1796598c87862d1dfda077c42cd8e
+SHA256: 4b1cfda0cbb053c4ee215efb80d9a262a1f08fbc2c5333c1a569e6394311ba04
+SHA512: e461ab70a0224ec1ded14ac45131d9318d1e69c14637f4c4068f831f9ffccdb2154abf0feaad273820e7491fe16acdf63e88be9708b318ae9895bfc2bc28e06d
 Description: Pure Player, the LiteSloth OS media player
  Plays audio CDs, DVDs, and the music and videos in your folders, and opens
  by itself when you put in a disc. Written in LiteSloth Scrawl; mpv does the
@@ -636,24 +691,6 @@ Description: Space, the LiteSloth code editor
 
 Package: xgate
 Architecture: all
-Version: 1.34
-Priority: optional
-Section: games
-Maintainer: LiteSloth <hello@litesloth.com>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1
-Filename: pool/xgate_1.34_all.deb
-Size: 11420
-MD5sum: 1122a7605426e2365da538b4332fecc3
-SHA1: b2daa9fb755db2eb4d5a38adb061a1b287bd7f81
-SHA256: 0527792f38c1a49bac42b56ab432f54c03b8d53fb9ec5524267102ac4f29421f
-SHA512: 0981f8a4bba2fb66f0bbaaba4167a19bcda6f824b6b442a83acf5602d7c1532c03cfa1cbc1e7f7b5752d2d56ab3d287468e9eefa500ca62ca38ef66f5bb7d740
-Description: XGate: whack Virus Vic before he junks your computers
- Little red devils run at your LiteSloth computers with sacks of junk.
- Click to whack them, drag the stolen LiteSloth screens back where they
- belong, and grab Charlie's paw to bonk everyone at once.
-
-Package: xgate
-Architecture: all
 Version: 1.35
 Priority: optional
 Section: games
@@ -683,6 +720,24 @@ MD5sum: 24aa36e731de4d739156eefa91cf85cf
 SHA1: d31efd3f8623082ba4fa36ac3c754d8ad4798e51
 SHA256: c385672a9307970646d0f8d8aa0b00e13fb7a69002968b8944d4750ad16734df
 SHA512: ec641312bb63155fe2aef0ac31035419097d8c2b86680bbb89078ea3c633250a349bdcc0299abf84c74d8a03c4bb0505d41fddbd350dc2362dee93a47ba3bc2c
+Description: XGate: whack Virus Vic before he junks your computers
+ Little red devils run at your LiteSloth computers with sacks of junk.
+ Click to whack them, drag the stolen LiteSloth screens back where they
+ belong, and grab Charlie's paw to bonk everyone at once.
+
+Package: xgate
+Architecture: all
+Version: 1.37
+Priority: optional
+Section: games
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1
+Filename: pool/xgate_1.37_all.deb
+Size: 11420
+MD5sum: 1cb4a1840a97ff1b333066f017a7812b
+SHA1: 82e9cf29eefcb3faa341c6172309284ae7941b5c
+SHA256: dc0fbcc142f7a32b2dd2d41ae4ec106ecc1a60a15448278a26350c68a24a2f6f
+SHA512: d535ab1a009daa351ef4553e729bcd3907fd0ec47a4d25ad7a5c1c701d74ef2e1ff489e849e465414a9f6ffc0c784faac8121e1790d81d78cf19e4c06ab8cbb0
 Description: XGate: whack Virus Vic before he junks your computers
  Little red devils run at your LiteSloth computers with sacks of junk.
  Click to whack them, drag the stolen LiteSloth screens back where they
