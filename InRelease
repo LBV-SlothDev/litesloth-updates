@@ -2,31 +2,31 @@
 Hash: SHA512
 
 Codename: noble
-Date: Thu, 03 Dec 2026 13:13:30 +0000
+Date: Thu, 03 Dec 2026 14:59:42 +0000
 Description: LiteSloth Family updates
 Label: LiteSloth Updates
 Origin: LiteSloth
 Suite: stable
 MD5Sum:
- 12fdfaa4dad8eda864a41d5c223bdfa1            44586 Packages
- 688fb5e3a72745316589197ff385aaae            13258 Packages.gz
- f06c7d1645b0e3f16afc3c5bd78095ef              149 Release
+ 26ef5ec23d62ccecf7e429e67a87db1f            44586 Packages
+ 0590bfc3505138788aedac514df5582a            13265 Packages.gz
+ 3740df78d9791dbb160d9aaacd0082f9              149 Release
 SHA1:
- 8be2ba5300e34a58abf7ff05739c22d6701ac228            44586 Packages
- f520aecdc6dc496f460e802ec1378e66ea7661c6            13258 Packages.gz
- 21f6e27d7913ef56c53a2781471550ee3306cd66              149 Release
+ 64e7fa2287a28ae4dcc4e99ca31a563f050404a9            44586 Packages
+ 3e0cbd98418d8e6f56dc537d52101f4cbb23cec7            13265 Packages.gz
+ 155fa2321ee7f68b5ce8887507bb1e37f8253600              149 Release
 SHA256:
- 5f574dce449aa108f56086472a6544679ff4d32abdc24f85979d7ad116b63676            44586 Packages
- 4ca5e4ebb8c19d5f55ec0faba84cc6e30613a3b02b2c1a0287e0f5aefe891f2c            13258 Packages.gz
- ceef3aad7e2109cff31aa07f8148b6eb497416871fa1b9b741b358d8826676e9              149 Release
+ 06be8ed9b6ce28951e3edb2b3983406e2147e3f3e078202fef9f191526673d31            44586 Packages
+ acf249d65a56ee7ced869b573c0ff50ac3f89a73642f800233b2f730b20a4ff3            13265 Packages.gz
+ 6b61ae8c1e4ba88dd43b2c67ea9e245ffe16fb4b62e14a1717e414823311e871              149 Release
 SHA512:
- 10f9fd7e6158f8212f21caabab46209dc760eaf363d9ba1cb38f41ff0d8f5d4b6ea81b096bef4e226456aeb0e3d054867865512eac89bece472b60896f230573            44586 Packages
- 1be3b5fa445cc8ecacbe16cc3760ecdb76bf6d06af74f1eab4422a4f113a9dd06d19b3c5c85ab7d98b48184c85694dfb544f943156298cbbc196b5f8ff3c2c9b            13258 Packages.gz
- d69563486dd3606e08f2b158b04c7e15dd2985df589a245a9456e6a6786de5eb82ab444d8119e13b034b41d9ea23a383a087dd87949254ebb2505b9a43782b4c              149 Release
+ 114013bd5b832b578fcedf80556ef42fbbaee6b6cc62b394a0b17ee35df79c56dc5c5acfe468f6bc9a80a58451b1115fcc38518d881fd08a40fa569503db9ebe            44586 Packages
+ 2c8c4aeeb4e32df51fd8647f25dac303311ebc2f8cc8dd6ff48c17a80b18157ec7909a17ceab8e3bab559e621da5cb480e54668f69fe612559219663657c820c            13265 Packages.gz
+ d397a7edf20751466abf33e81ab25e523b71a098c846f54d56db6a423fc125f01568752ecfd26e1032a13a758c6441de4f8593aaa85be7d504e5abc2d7644d75              149 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRld7qeoJiETcpq/EXzL/iLshWnJgUCaxFq+gAKCRDzL/iLshWn
-JplIAQCockWW1MdXF1ApmDNVppnoXjPtHIW1DX0v8dB8I2CN/wD7BOQYJBWf31Rj
-Xco+qKhZUOAXazQ9L4CpDx2K0XqSmgA=
-=qHTW
+iHUEARYKAB0WIQRld7qeoJiETcpq/EXzL/iLshWnJgUCaxGD3gAKCRDzL/iLshWn
+JgkIAP0Rxy79mBB6K8OGD0is0C9QrBgKQ6BgqZ4+orZifjaTnwEA3lwC2vUTE4qq
+U+0p/QJwfCE697ad1bmgbkwYeK61UQI=
+=wFLZ
 -----END PGP SIGNATURE-----
