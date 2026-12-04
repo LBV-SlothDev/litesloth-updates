@@ -888,6 +888,24 @@ Description: Pure Player, the LiteSloth OS media player
  by itself when you put in a disc. Written in LiteSloth Scrawl; mpv does the
  playing underneath.
 
+Package: puresearch
+Architecture: all
+Version: 1.0.202612012103
+Priority: optional
+Section: web
+Maintainer: LiteSloth <noreply@puresearch.io>
+Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1 | gir1.2-webkit2-4.0
+Filename: pool/puresearch_1.0.202612012103_all.deb
+Size: 230502
+MD5sum: 5f03290d28b8d6950337e09803a89e5d
+SHA1: 669a9587a063d6031aaadd20dd21c637660d44cf
+SHA256: 86af52a608442c96de7a0b13b17699876985267f36cb580b948b6764031e75e0
+SHA512: 6bc07ed3b550b95c9f01d8d72afcc1add14b527fb1dcdd1c5636e3e2578a6b6b781044c7689419786007fcfbc17ecc33e8b34abe4bd2ff5d5183469874c7525d
+Homepage: https://puresearch.io
+Description: PureSearch browser
+ A tabbed browser for PureSearch (puresearch.io), with the PureSearch family
+ filter, .vibe site addresses and downloads, like the Windows and Mac apps.
+
 Package: scrawl-window
 Architecture: all
 Version: 1.48
