@@ -904,23 +904,6 @@ Description: Plain app windows for LiteSloth Scrawl programs
 
 Package: space-files
 Architecture: amd64
-Version: 1.0.13
-Priority: optional
-Section: devel
-Maintainer: LiteSloth <hello@litesloth.com>
-Breaks: space (<< 1.0.13)
-Replaces: space (<< 1.0.13)
-Filename: pool/space-files_1.0.13_amd64.deb
-Size: 50053016
-MD5sum: c3f69096821644d160a78963ad1c1a9e
-SHA1: e7b3fd1a97c5b2092874c89a8b631ff817d6fc9f
-SHA256: 680fb33068c2ff4353350c349c04d2c2f55c148b89d9d6fc3e30757f98baca6c
-SHA512: 39435c8189f8458e8a9fa9cc9e6b87420abcc81ebdd97292f6d9f61d8239a32ed46cd7ff6781363a9f70876041e701a4d18250e25b3d81d2cf94006fe263ddb2
-Description: Space, the LiteSloth code editor (program files, part 2)
- The second half of Space's program files. Install the "space" package.
-
-Package: space-files
-Architecture: amd64
 Version: 1.0.14
 Priority: optional
 Section: devel
@@ -953,27 +936,22 @@ SHA512: 89c0707c03a22adf3b07e34907d7ce37556b6ca09c34b10dec10822acf74c230215c05f2
 Description: Space, the LiteSloth code editor (program files, part 2)
  The second half of Space's program files. Install the "space" package.
 
-Package: space
+Package: space-files
 Architecture: amd64
-Version: 1.0.13
+Version: 1.0.16
 Priority: optional
 Section: devel
 Maintainer: LiteSloth <hello@litesloth.com>
-Depends: space-files (= 1.0.13), libnss3, libgtk-3-0 | libgtk-3-0t64, libxkbfile1, libsecret-1-0, libgbm1, libasound2 | libasound2t64, xdg-utils
-Recommends: litesloth-scrawl
-Breaks: space-files (<< 1.0.13)
-Replaces: space-files (<< 1.0.13)
-Filename: pool/space_1.0.13_amd64.deb
-Size: 76757720
-MD5sum: f26330cd86fa454d1f80febf4a90378c
-SHA1: 2e115f2527a4036403867884b318d5f62cdfd295
-SHA256: f3b80502217aa0f7f6a25ba4c2252eba3860f0bfbedddf367080d43b041892ba
-SHA512: 60269d36f98fd91b1882fc6d6c54e8322d080f56c6fb7f778b6f70d6e029c93610a11ddefbe279c32837ab83bfa275e0d1c0602d9469df14ad65baf96556d926
-Homepage: https://litesloth.com
-Description: Space, the LiteSloth code editor
- A code editor built from the open-source Code - OSS project, with
- LiteSloth Scrawl built in: colors, hover help, snippets, Run and Run Tests.
- Add-ons come from Open VSX.
+Breaks: space (<< 1.0.16)
+Replaces: space (<< 1.0.16)
+Filename: pool/space-files_1.0.16_amd64.deb
+Size: 50291116
+MD5sum: b8d3e2d262de6b2903c2eab769a01133
+SHA1: 7e891437b2bb99fec899653c1b1af8b521c93ff8
+SHA256: e8cfb55e0984819031a3bba3f5b9b78ccb9c35cd44ac7daa06a08fed7a60e9a1
+SHA512: 08df64ca441284065e03f8f1f24ff21f01734a33385ebbe65bce300035ff82b9ee87abed1b0d5667ae36d4ddeff39683872cd13f1c68477afa6f463cd4a59eab
+Description: Space, the LiteSloth code editor (program files, part 2)
+ The second half of Space's program files. Install the "space" package.
 
 Package: space
 Architecture: amd64
@@ -1013,6 +991,28 @@ MD5sum: d732662e3d0e7452ac803c2687485e87
 SHA1: 2a3871a0bbcee3257b500567c922ecea1dba024f
 SHA256: e02eabd49a1687440f7f04fc86daca1594ea9715aa781c98c21bb91386558703
 SHA512: 5cd1575befa153d9fdc2df7e78c36938042474cfbb5781e75725dc3148b58ed2857c0ebc10ba9171e166fba60fddf6e4c3ec9ff1baaabb661c9bec2d98f3f210
+Homepage: https://litesloth.com
+Description: Space, the LiteSloth code editor
+ A code editor built from the open-source Code - OSS project, with
+ LiteSloth Scrawl built in: colors, hover help, snippets, Run and Run Tests.
+ Add-ons come from Open VSX.
+
+Package: space
+Architecture: amd64
+Version: 1.0.16
+Priority: optional
+Section: devel
+Maintainer: LiteSloth <hello@litesloth.com>
+Depends: space-files (= 1.0.16), libnss3, libgtk-3-0 | libgtk-3-0t64, libxkbfile1, libsecret-1-0, libgbm1, libasound2 | libasound2t64, xdg-utils
+Recommends: litesloth-scrawl
+Breaks: space-files (<< 1.0.16)
+Replaces: space-files (<< 1.0.16)
+Filename: pool/space_1.0.16_amd64.deb
+Size: 76806216
+MD5sum: a9007e98b7c2e3fc134b79fc077d90e2
+SHA1: 944826d3d073c70bb7e29cdbf4027d4ba8d0b8fe
+SHA256: 6409d5107e76fbfefc307caa9fc8e3a6ad93beb073ac4a196141e8e74b612134
+SHA512: a63de44c462c6115f6a42b2365151b23b2f540f661b23a6691f5be6d0eae00f8593c6ac684ec2d8a9e4c0127c65ba009eaea2e5d5594a28d8728152176c33236
 Homepage: https://litesloth.com
 Description: Space, the LiteSloth code editor
  A code editor built from the open-source Code - OSS project, with
