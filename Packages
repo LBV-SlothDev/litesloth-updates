@@ -907,6 +907,24 @@ Description: PureSearch browser
  A tabbed browser for PureSearch (puresearch.io), with the PureSearch family
  filter, .vibe site addresses and downloads, like the Windows and Mac apps.
 
+Package: puresearch
+Architecture: all
+Version: 1.0.202612042329
+Priority: optional
+Section: web
+Maintainer: LiteSloth <noreply@puresearch.io>
+Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1 | gir1.2-webkit2-4.0
+Filename: pool/puresearch_1.0.202612042329_all.deb
+Size: 230668
+MD5sum: a452c42088661c456674f05c9a34ac33
+SHA1: 470ed95851174c82cda8066ad334799a281cdf95
+SHA256: 6f930d7f0558647180109ea29fc4df91e7684dacd4bb8fdad00dd6983b413eb7
+SHA512: 02d061575ecf2b88b356c8f7a5b48075ea82bd1627ea18a2fdbd48dac0d69b6c3c74f8c171aef8f879d72bb8456858c9345c758a4aaf97b1dd0566c8bfb87cc2
+Homepage: https://puresearch.io
+Description: PureSearch browser
+ A tabbed browser for PureSearch (puresearch.io), with the PureSearch family
+ filter, .vibe site addresses and downloads, like the Windows and Mac apps.
+
 Package: scrawl-window
 Architecture: all
 Version: 1.49
