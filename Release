@@ -1,22 +1,22 @@
 Codename: noble
-Date: Sat, 05 Dec 2026 01:11:12 +0000
+Date: Sun, 06 Dec 2026 02:50:41 +0000
 Description: LiteSloth Family updates
 Label: LiteSloth Updates
 Origin: LiteSloth
 Suite: stable
 MD5Sum:
- 96cc65ac5c3aa1c27cf3bd483edfa814            50969 Packages
- 82062733ffe31d9279afd6d1aff3db4c            15246 Packages.gz
- 10c86e517def17cbe2dbff6edd4ad972              149 Release
+ 864066f3fb10323c3ff6127ada691da0            50969 Packages
+ eca4a441038a688beef5a00efbeeb928            15171 Packages.gz
+ ae5eb216e19d45ed292e3b23cba7ad37              149 Release
 SHA1:
- c833c4624560e1aae931fb40b770a784a04f541c            50969 Packages
- 505634c89da7eff65fce262536f4ee87ac1c842b            15246 Packages.gz
- a986a88af8c6beab61837daab503c6f5333227d5              149 Release
+ dd3b5afaf5c542f7aed1318603e5460bf6d5744f            50969 Packages
+ d693896709fe06ccc7a3edfaed0fd8f3cff633f6            15171 Packages.gz
+ 74997ade0f4bb93b83f9f63536351d383f592b93              149 Release
 SHA256:
- cd7ae8be0a02349767276b7af1b61eb6ad2dfcba6be1903ecddc5a3bf9885602            50969 Packages
- 675108bba1a13c88ae7e6c77b0b97cda550f300e43c5e6bed8118edb05f88080            15246 Packages.gz
- f9ae0a72273487635851ae5ff6aa12c221cb067541eebc9c12a50a84e9855001              149 Release
+ 4ed0106155f387d80fda3b4338401feac7e4d2552fb0e1e52cab8603e8d1fdf0            50969 Packages
+ dc80494c2180d4fc499530421376ad1381a56d9f5691af7226e95933d686940f            15171 Packages.gz
+ a4ea7dbce2b4d9680e4f4d598bebe853a916e25e0ae8b25cd5359dfd804e2609              149 Release
 SHA512:
- 5202ead24eff0f6693020816e7e03be7eaca856059164170d364ce4505df1329e98cf920f6852742bfc6850f3662aab47ab451fd57b2487122e897b76540c9bd            50969 Packages
- ed255bdc91908d04dba0ba0fd2f812d1fb865a6fc895d19e0c62d6ab73205c046fff88273e875939a215040249d0d339242f2323e4364e90923b467876e1c17c            15246 Packages.gz
- 6c0a5abbc1d351215108f4807a7dad9306e6b9ec3725730109fbe055cd11c63a9e2a104a4f67c88e555995831b6c35c6969d77a16dd2f264aab1ec40ea26e7e0              149 Release
+ 8fa097e72e1fe28e8e3740f62775c2dbcbb4166c43dde134be57a70130ff8a7b068188ec404a0e957edfc2c6375a8765c7ce0125bb42e44887f320ea59bcbc1d            50969 Packages
+ 7a7c28b522f2261f209b117e1066bae8c937c6879f8d28a331d0a8952ab4e02630fa42ee8ba24fef0469e3edbbfcc4b96a2714a2708f2ef8bdd9b3e38bca6ab8            15171 Packages.gz
+ 59f0a42f5ee94e68d27b8907ae8ab4a5a8849c41dccd8cbfa3b424257c66d166e099d285cd08b13e26c4f7b80cd54f46f1fb9f399a62cae287bb2e342947aae9              149 Release
